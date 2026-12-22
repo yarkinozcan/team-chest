@@ -1,0 +1,57 @@
+{
+  "roles": {
+    "manager": {
+      "engine": "claude",
+      "model": "opus"
+    },
+    "reviewer": {
+      "engine": "claude",
+      "model": "opus"
+    },
+    "engineer": {
+      "engine": "claude",
+      "model": "sonnet",
+      "context_window": 200000
+    },
+    "specialist": {
+      "engine": "claude",
+      "model": "opus",
+      "context_window": 200000
+    }
+  },
+  "engines": {
+    "claude": {
+      "type": "claude",
+      "command": "claude"
+    }
+  },
+  "test_command": "",
+  "format_command": "",
+  "setup_command": "",
+  "hiring": "auto",
+  "shared_paths": [
+    "package.json",
+    "package-lock.json",
+    "pnpm-lock.yaml",
+    "yarn.lock",
+    "Cargo.toml",
+    "Cargo.lock",
+    "pyproject.toml",
+    "requirements.txt",
+    "go.mod",
+    "go.sum"
+  ],
+  "limits": {
+    "handover_at": 0.6,
+    "hard_stop_at": 0.85,
+    "records_per_file": 5,
+    "index_records": 30,
+    "failures_before_specialist": 2,
+    "attempts_per_task": 5,
+    "sessions_per_task": 10,
+    "tasks_per_request": 12,
+    "max_usd_per_request": 5.0,
+    "command_timeout_minutes": 20,
+    "session_timeout_minutes": 45
+  }
+}

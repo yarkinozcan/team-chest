@@ -1,0 +1,100 @@
+# Compiled sources & build output
+*.class
+target/
+build/
+out/
+.gradle/
+
+# JVM crash & profiling artifacts
+hs_err_pid*
+replay_pid*
+*.hprof
+*.stackdump
+
+# Git conflict & backup artifacts
+*.orig
+*.BACKUP.*
+*.BASE.*
+*.LOCAL.*
+*.REMOTE.*
+
+# Maven
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+.mvn/timing.properties
+
+# Gradle
+gradle-app.setting
+.gradletasknamecache
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse / Spring Tool Suite
+.project
+.classpath
+.settings/
+.apt_generated/
+.factorypath
+.springBeans
+.sts4-cache/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Sublime Text
+*.sublime-workspace
+
+# macOS 
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# Logs & temporary files
+logs/
+*.log
+*.log.*
+*.tmp
+*.bak
+*.sw?
+
+# Environment & local secrets
+.env
+.env.*
+*.local
+*.pem
+*.key
+*.keystore
+*.p12
+application-local.yml
+application-local.yaml
+application-local.properties
+application-secret*.yml
+application-secret*.yaml
+application-secret*.properties
